@@ -1,0 +1,14 @@
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\bin\Debug\net8.0\LINQ Simple Task.exe
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\bin\Debug\net8.0\LINQ Simple Task.deps.json
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\bin\Debug\net8.0\LINQ Simple Task.runtimeconfig.json
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\bin\Debug\net8.0\LINQ Simple Task.dll
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\bin\Debug\net8.0\LINQ Simple Task.pdb
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\obj\Debug\net8.0\LINQ Simple Task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\obj\Debug\net8.0\LINQ Simple Task.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\obj\Debug\net8.0\LINQ Simple Task.AssemblyInfo.cs
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\obj\Debug\net8.0\LINQ Simple Task.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\obj\Debug\net8.0\LINQ Simple Task.dll
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\obj\Debug\net8.0\refint\LINQ Simple Task.dll
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\obj\Debug\net8.0\LINQ Simple Task.pdb
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\obj\Debug\net8.0\LINQ Simple Task.genruntimeconfig.cache
+C:\Users\hp\Desktop\Backend-Soultion\LINQ Simple Task Soultion\LINQ Simple Task\obj\Debug\net8.0\ref\LINQ Simple Task.dll
